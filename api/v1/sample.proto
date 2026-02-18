@@ -5,7 +5,7 @@ package thingz.io.grpc.grpcme.v1;
 import "google/protobuf/any.proto";
 import "google/protobuf/timestamp.proto";
 
-option go_package = "github.com/mchmarny/grpcme/pkg/api/v1";
+option go_package = "github.com/soumya-901/grpcme/pkg/api/v1";
 
 // Service provides APIs for client applications to interact with the server.
 // It includes methods for basic functionality and streaming data.

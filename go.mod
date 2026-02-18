@@ -1,4 +1,4 @@
-module github.com/mchmarny/grpcme
+module github.com/soumya-901/grpcme
 
 go 1.21
 

@@ -4,9 +4,9 @@ import (
 	"context"
 	"log"
 
-	pb "github.com/mchmarny/grpcme/pkg/api/v1"
-	"github.com/mchmarny/grpcme/pkg/provider"
 	"github.com/pkg/errors"
+	pb "github.com/soumya-901/grpcme/pkg/api/v1"
+	"github.com/soumya-901/grpcme/pkg/provider"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/connectivity"
 	"google.golang.org/grpc/credentials/insecure"

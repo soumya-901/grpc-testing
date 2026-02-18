@@ -7,7 +7,7 @@ import (
 	"net"
 	"sync/atomic"
 
-	pb "github.com/mchmarny/grpcme/pkg/api/v1"
+	pb "github.com/soumya-901/grpcme/pkg/api/v1"
 
 	"github.com/pkg/errors"
 	"google.golang.org/grpc"

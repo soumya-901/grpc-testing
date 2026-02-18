@@ -7,7 +7,7 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	pb "github.com/mchmarny/grpcme/pkg/api/v1"
+	pb "github.com/soumya-901/grpcme/pkg/api/v1"
 	"github.com/stretchr/testify/assert"
 	"google.golang.org/grpc/test/bufconn"
 	anypb "google.golang.org/protobuf/types/known/anypb"

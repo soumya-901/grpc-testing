@@ -5,9 +5,9 @@ import (
 	"log"
 
 	"github.com/google/uuid"
-	pb "github.com/mchmarny/grpcme/pkg/api/v1"
-	"github.com/mchmarny/grpcme/pkg/provider"
 	"github.com/pkg/errors"
+	pb "github.com/soumya-901/grpcme/pkg/api/v1"
+	"github.com/soumya-901/grpcme/pkg/provider"
 	anypb "google.golang.org/protobuf/types/known/anypb"
 	tspb "google.golang.org/protobuf/types/known/timestamppb"
 	wrbp "google.golang.org/protobuf/types/known/wrapperspb"

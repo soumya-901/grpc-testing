@@ -6,8 +6,8 @@ import (
 	"log"
 	"time"
 
-	"github.com/mchmarny/grpcme/pkg/client"
-	"github.com/mchmarny/grpcme/pkg/provider"
+	"github.com/soumya-901/grpcme/pkg/client"
+	"github.com/soumya-901/grpcme/pkg/provider"
 )
 
 var (

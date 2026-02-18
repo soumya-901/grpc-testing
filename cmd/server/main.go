@@ -5,7 +5,7 @@ import (
 	"flag"
 	"log"
 
-	"github.com/mchmarny/grpcme/pkg/server"
+	"github.com/soumya-901/grpcme/pkg/server"
 )
 
 var (
